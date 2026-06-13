@@ -1,0 +1,47 @@
+# macOS and system files
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments and credentials
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs and runtime artifacts
+*.log
+logs/
+
+# Temporary, cache, and backup files
+tmp/
+temp/
+cache/
+.cache/
+*.tmp
+*.bak
+*.backup
+*~
+
+# Private or unpublished data should stay outside the public repository.
+# Public toy CSVs and documented public WQP snapshots remain trackable.
+private_data/
+raw_private/
+real_private_data/
+
+# Large local downloads or ad hoc exports not intended for GitHub.
+downloads/
+large_downloads/
+local_downloads/
+*.zip
+*.tar
+*.tar.gz
+*.tgz

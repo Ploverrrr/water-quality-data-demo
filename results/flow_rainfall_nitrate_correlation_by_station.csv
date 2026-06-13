@@ -1,0 +1,4 @@
+station,pearson_flow_nitrate,spearman_flow_nitrate,pearson_rainfall_nitrate,spearman_rainfall_nitrate,sample_count
+Downstream,0.853,0.655,0.862,0.646,23
+Midstream,0.573,0.468,0.622,0.516,25
+Upstream,0.219,0.147,0.443,0.43,26

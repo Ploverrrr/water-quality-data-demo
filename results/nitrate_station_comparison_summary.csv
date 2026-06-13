@@ -1,0 +1,4 @@
+station,sample_count,mean,median,std,min,max
+Upstream,26,1.646,1.67,0.244,1.14,2.168
+Midstream,25,2.455,2.385,0.315,1.876,3.051
+Downstream,23,3.154,3.117,0.451,2.326,4.685

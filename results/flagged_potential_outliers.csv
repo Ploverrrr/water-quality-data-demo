@@ -1,0 +1,5 @@
+date,station,temperature_c,dissolved_oxygen_mg_l,rainfall_mm,flow_m3_s,nitrate_mg_l,phosphate_mg_l,turbidity_ntu,ph,flag_high_nitrate,flag_unrealistic_ph,flag_high_turbidity,flag_negative_turbidity,flag_unrealistic_do,flag_potential_outlier
+2024-03-17,Upstream,14.15,8.95,0.24,19.45,1.828,0.046,-0.12,7.39,False,False,False,True,False,True
+2024-03-31,Upstream,11.12,9.21,2.93,32.67,1.737,0.055,120.0,7.19,False,False,True,False,False,True
+2024-01-21,Midstream,8.2,9.78,0.9,19.66,2.472,0.102,9.48,10.8,False,True,False,False,False,True
+2024-04-28,Downstream,17.14,7.26,7.52,37.61,15.0,0.147,15.9,7.17,True,False,False,False,False,True

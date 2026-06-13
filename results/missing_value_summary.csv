@@ -1,0 +1,11 @@
+variable,missing_count,missing_percent
+date,0,0.0
+station,0,0.0
+temperature_c,0,0.0
+dissolved_oxygen_mg_l,2,2.56
+rainfall_mm,0,0.0
+flow_m3_s,0,0.0
+nitrate_mg_l,3,3.85
+phosphate_mg_l,3,3.85
+turbidity_ntu,0,0.0
+ph,0,0.0

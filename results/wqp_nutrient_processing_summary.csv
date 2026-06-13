@@ -1,0 +1,8 @@
+metric,value
+raw_rows,1522
+processed_long_rows,1522
+wide_daily_rows,362
+direct_numeric_rows,807
+non_detect_rows,706
+date_min,2001-12-17
+date_max,2023-12-07

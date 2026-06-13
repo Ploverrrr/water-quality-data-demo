@@ -1,0 +1,9 @@
+raw_variable,clean_variable,original_missing_count,final_missing_count,values_set_to_na_by_qc
+nitrate_mg_l,nitrate_mg_l_clean,3,4,1
+ph,ph_clean,0,1,1
+turbidity_ntu,turbidity_ntu_clean,0,2,2
+dissolved_oxygen_mg_l,dissolved_oxygen_mg_l_clean,2,2,0
+phosphate_mg_l,phosphate_mg_l_clean,3,3,0
+temperature_c,temperature_c_clean,0,0,0
+rainfall_mm,rainfall_mm_clean,0,0,0
+flow_m3_s,flow_m3_s_clean,0,0,0
